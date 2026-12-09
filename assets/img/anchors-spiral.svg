@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect width="480" height="300" fill="#fff"/>
+  <!-- loop at the start -->
+  <ellipse cx="48" cy="140" rx="26" ry="18" fill="none" stroke="#5B4A82" stroke-width="6"/>
+  <!-- strand -->
+  <line x1="74" y1="140" x2="372" y2="140" stroke="#5B4A82" stroke-width="7"/>
+  <!-- anchors winding around the strand: one at a time, turning top, side, bottom -->
+  <g stroke="#5B4A82" stroke-width="4" stroke-linecap="round">
+    <path d="M104 140 l-16 -18"/>
+    <path d="M134 140 l-18 -4"/>
+    <path d="M164 140 l-16 18"/>
+    <path d="M194 140 l-18 4"/>
+    <path d="M224 140 l-16 -18"/>
+    <path d="M254 140 l-18 -4"/>
+    <path d="M284 140 l-16 18"/>
+    <path d="M314 140 l-18 4"/>
+    <path d="M344 140 l-16 -18"/>
+  </g>
+  <!-- needle at the other end -->
+  <path d="M372 140 C 412 140, 448 118, 452 80" fill="none" stroke="#4A4542" stroke-width="7" stroke-linecap="round"/>
+  <text x="48" y="200" text-anchor="middle" style="font:600 17px Arial,sans-serif;fill:#3A3532">Loop</text>
+  <text x="224" y="200" text-anchor="middle" style="font:600 17px Arial,sans-serif;fill:#3A3532">Anchors wind around</text>
+  <text x="436" y="200" text-anchor="middle" style="font:600 17px Arial,sans-serif;fill:#3A3532">Needle</text>
+  <text x="240" y="250" text-anchor="middle" style="font:400 16px Arial,sans-serif;fill:#3A3532">Some designs have a needle at each end instead of a loop.</text>
+  <text x="240" y="276" text-anchor="middle" style="font:400 15px Arial,sans-serif;fill:#3A3532">Drawing, not to scale</text>
+</svg>

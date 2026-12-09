@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
+  <rect width="480" height="320" fill="#fff"/>
+  <!-- needle body, curved, ending in a rounded (blunt) tip -->
+  <path d="M60 250 A190 190 0 0 1 330 92" fill="none" stroke="#4A4542" stroke-width="14" stroke-linecap="butt"/>
+  <circle cx="333" cy="90" r="9" fill="#4A4542"/>
+  <path d="M60 250 A190 190 0 0 1 72 226" fill="none" stroke="#2A2624" stroke-width="20"/>
+  <path d="M40 286 C 46 270, 52 262, 60 250" fill="none" stroke="#6B4FA0" stroke-width="4"/>
+  <!-- enlarged tip -->
+  <circle cx="400" cy="200" r="64" fill="none" stroke="#8A817C" stroke-width="2" stroke-dasharray="4 5"/>
+  <path d="M340 92 L 372 150" stroke="#8A817C" stroke-width="2" stroke-dasharray="4 5"/>
+  <path d="M352 236 L 412 182" stroke="#4A4542" stroke-width="30" stroke-linecap="round"/>
+  <text x="400" y="296" text-anchor="middle" style="font:600 18px Arial,sans-serif;fill:#3A3532">Rounded tip</text>
+</svg>

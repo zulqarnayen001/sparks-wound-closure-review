@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect width="480" height="300" fill="#fff"/>
+  <!-- fixation tab at the start -->
+  <rect x="24" y="118" width="40" height="44" rx="4" fill="#C1BBB3" stroke="#3A3532" stroke-width="2"/>
+  <!-- strand -->
+  <line x1="64" y1="140" x2="372" y2="140" stroke="#5B4A82" stroke-width="7"/>
+  <!-- anchors in pairs on opposite sides, all pointing back -->
+  <g stroke="#5B4A82" stroke-width="4" stroke-linecap="round">
+    <path d="M100 140 l-16 -18 M100 140 l-16 18"/>
+    <path d="M140 140 l-16 -18 M140 140 l-16 18"/>
+    <path d="M180 140 l-16 -18 M180 140 l-16 18"/>
+    <path d="M220 140 l-16 -18 M220 140 l-16 18"/>
+    <path d="M260 140 l-16 -18 M260 140 l-16 18"/>
+    <path d="M300 140 l-16 -18 M300 140 l-16 18"/>
+    <path d="M340 140 l-16 -18 M340 140 l-16 18"/>
+  </g>
+  <!-- needle at the other end -->
+  <path d="M372 140 C 412 140, 448 118, 452 80" fill="none" stroke="#4A4542" stroke-width="7" stroke-linecap="round"/>
+  <text x="44" y="200" text-anchor="middle" style="font:600 17px Arial,sans-serif;fill:#3A3532">Tab</text>
+  <text x="220" y="200" text-anchor="middle" style="font:600 17px Arial,sans-serif;fill:#3A3532">Anchors in pairs</text>
+  <text x="436" y="200" text-anchor="middle" style="font:600 17px Arial,sans-serif;fill:#3A3532">Needle</text>
+  <text x="240" y="276" text-anchor="middle" style="font:400 15px Arial,sans-serif;fill:#3A3532">Drawing, not to scale</text>
+</svg>
